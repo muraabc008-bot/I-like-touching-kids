@@ -1,0 +1,19 @@
+import pyautogui
+import time
+
+def auto_type():
+    
+    time.sleep(3)
+    
+    try:
+        while True:
+            pyautogui.write("I like touching kids")
+      
+            pyautogui.press("enter")
+            
+            time.sleep(0.1)
+            
+    except KeyboardInterrupt:
+
+if __name__ == "__main__":
+    auto_type()
